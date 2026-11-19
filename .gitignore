@@ -1,8 +1,6 @@
 node_modules
 .next
 out
-.env
-.env.local
 .env*.local
 public/sw.js
 public/sw.js.map
@@ -16,3 +14,4 @@ supabase/.temp
 supabase/.branches
 
 .vercel
+config.bat
