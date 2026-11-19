@@ -4,9 +4,9 @@
   "private": true,
   "description": "Votepaddie - voter readiness and result trust for Nigerian elections (hackathon prototype)",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "typecheck": "tsc --noEmit",
     "lint": "next lint",
     "test": "vitest run"
